@@ -31,12 +31,12 @@
 
 I'm an aspiring **Data Analyst** passionate about transforming raw data into meaningful insights through analytical thinking, statistical techniques, and data visualization.
 
-- B.Tech in Information Technology (2022–2026).
-- Data Analyst Intern at Techolas Technologies.
-- Interested in Data Analytics, Business Intelligence, and Statistical Analysis.
-- Enjoy exploring datasets, identifying patterns, and communicating insights.
-- Continuously developing my skills in Python, SQL, Machine Learning, and BI tools.
-- Open to entry-level Data Analyst opportunities.
+- 🎓 B.Tech in Information Technology (2022–2026).
+- 💼 Data Analyst Intern at Techolas Technologies.
+- 📊 Interested in Data Analytics, Business Intelligence, and Statistical Analysis.
+- 🔍 Enjoy exploring datasets, identifying patterns, and communicating insights.
+- 🌱 Continuously developing my skills in Python, SQL, Machine Learning, and BI tools.
+- 🎯 Open to entry-level Data Analyst opportunities.
 
 ---
 
@@ -206,33 +206,136 @@ Practicing programming fundamentals, logical thinking, and problem-solving throu
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="180">
-<strong>01</strong><br/><br/>
-Data Collection
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/01-DATA%20COLLECTION-FFFFFF?style=for-the-badge&labelColor=202020"/>
+
+<br/><br/>
+
+<img src="https://cdn.simpleicons.org/googlesheets/FFFFFF" width="34"/>
+
+<br/><br/>
+
+**Data Collection**
+
+<sub>Gathering & sourcing datasets</sub>
+
 </td>
-<td align="center" width="180">
-<strong>02</strong><br/><br/>
-Data Cleaning
+
+<td align="center" width="5%">
+
+<img src="https://img.icons8.com/ios-filled/50/ffffff/long-arrow-right.png" width="28"/>
+
 </td>
-<td align="center" width="180">
-<strong>03</strong><br/><br/>
-Exploratory Analysis
+
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/02-DATA%20CLEANING-FFFFFF?style=for-the-badge&labelColor=202020"/>
+
+<br/><br/>
+
+<img src="https://cdn.simpleicons.org/pandas/FFFFFF" width="34"/>
+
+<br/><br/>
+
+**Data Cleaning**
+
+<sub>Preprocessing & transformation</sub>
+
+</td>
+
+<td align="center" width="5%">
+
+<img src="https://img.icons8.com/ios-filled/50/ffffff/long-arrow-right.png" width="28"/>
+
+</td>
+
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/03-EDA-FFFFFF?style=for-the-badge&labelColor=202020"/>
+
+<br/><br/>
+
+<img src="https://cdn.simpleicons.org/python/FFFFFF" width="34"/>
+
+<br/><br/>
+
+**Exploratory Analysis**
+
+<sub>Discovering patterns & trends</sub>
+
 </td>
 </tr>
+</table>
+
+<br/>
+
+<img src="https://img.icons8.com/ios-filled/50/ffffff/down.png" width="25" alt="Down arrow"/>
+
+<br/><br/>
+
+<table width="100%">
 <tr>
-<td align="center">
-<strong>04</strong><br/><br/>
-SQL & Statistics
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/06-INSIGHTS%20%26%20REPORTING-FFFFFF?style=for-the-badge&labelColor=202020"/>
+
+<br/><br/>
+
+<img src="https://img.icons8.com/ios-filled/50/ffffff/idea.png" width="34"/>
+
+<br/><br/>
+
+**Insights & Reporting**
+
+<sub>Communicating business insights</sub>
+
 </td>
-<td align="center">
-<strong>05</strong><br/><br/>
-Data Visualization
+
+<td align="center" width="5%">
+
+<img src="https://img.icons8.com/ios-filled/50/ffffff/long-arrow-left.png" width="28"/>
+
 </td>
-<td align="center">
-<strong>06</strong><br/><br/>
-Insights & Reporting
+
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/05-DATA%20VISUALIZATION-FFFFFF?style=for-the-badge&labelColor=202020"/>
+
+<br/><br/>
+
+<img src="https://cdn.simpleicons.org/powerbi/FFFFFF" width="34"/>
+
+<br/><br/>
+
+**Data Visualization**
+
+<sub>Dashboards & visual storytelling</sub>
+
+</td>
+
+<td align="center" width="5%">
+
+<img src="https://img.icons8.com/ios-filled/50/ffffff/long-arrow-left.png" width="28"/>
+
+</td>
+
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/04-SQL%20%26%20STATISTICS-FFFFFF?style=for-the-badge&labelColor=202020"/>
+
+<br/><br/>
+
+<img src="https://cdn.simpleicons.org/postgresql/FFFFFF" width="34"/>
+
+<br/><br/>
+
+**SQL & Statistics**
+
+<sub>Querying & statistical analysis</sub>
+
 </td>
 </tr>
 </table>
