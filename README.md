@@ -74,21 +74,7 @@
 
 ## Featured Projects
 
-### 1. Supply Chain Bottleneck & Late Delivery Analyzer
-
-**Goal:** Analyze delivery performance, identify operational bottlenecks, and predict late deliveries using historical supply-chain data.
-
-- Cleaned and prepared the DataCo supply-chain dataset for analysis.
-- Used **Python, Pandas, NumPy, and exploratory data analysis** to investigate delivery patterns.
-- Stored and queried analytical data using **MySQL**.
-- Developed a machine-learning pipeline with **Scikit-learn** to predict late-delivery risk.
-- Building interactive **Power BI dashboards** to explore delivery performance across products, categories, regions, and countries.
-
-**Tech:** Python · Pandas · NumPy · Scikit-learn · MySQL · Power BI · Excel
-
-> Project status: Portfolio project in development. Add the public repository link here when it is published.
-
-### 2. Customer Shopping Behavior Analysis
+### 1. Customer Shopping Behavior Analysis
 
 **Goal:** Explore customer shopping patterns and turn transactional data into useful business insights.
 
@@ -100,7 +86,7 @@
 
 🔗 **Repository:** [Data-Analytics-Project](https://github.com/soorajsunil38/Data-Analytics-Project)
 
-### 3. Python File Organizer
+### 2. Python File Organizer
 
 A Python utility that organizes files by extension and moves them into automatically created folders.
 
@@ -108,7 +94,7 @@ A Python utility that organizes files by extension and moves them into automatic
 
 🔗 **Repository:** [python_file_organizer](https://github.com/soorajsunil38/python_file_organizer)
 
-### 4. Problem Solving
+### 3. Problem Solving
 
 Practicing programming fundamentals and logical problem-solving through coding challenges.
 
