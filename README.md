@@ -38,47 +38,57 @@ I'm an aspiring **Data Analyst** passionate about transforming raw data into mea
 
 ## 🛠️ Technical Skills
 
-### Programming & Data Analysis
+### 💻 Programming & Data Analysis
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,r" />
-</p>
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
-</p>
+| Python | R |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=python" width="55"/> | <img src="https://skillicons.dev/icons?i=r" width="55"/> |
 
-### Databases & Query Languages
+<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres"/>
-</p>
+| Pandas | NumPy | Matplotlib | Seaborn |
+|:---:|:---:|:---:|:---:|
+| <img src="https://cdn.simpleicons.org/pandas/150458" width="38"/> | <img src="https://cdn.simpleicons.org/numpy/013243" width="38"/> | <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="38"/> | <img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="65"/> |
 
-<p>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
-</p>
+</div>
 
-### Business Intelligence & Visualization
+---
 
-<p>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-</p>
+### 🗄️ Databases & Query Languages
 
-### Machine Learning & Development Tools
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</p>
+| MySQL | PostgreSQL | SQL |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=mysql" width="55"/> | <img src="https://skillicons.dev/icons?i=postgres" width="55"/> | <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="55"/> |
+
+</div>
+
+---
+
+### 📊 Business Intelligence & Visualization
+
+<div align="center">
+
+| Power BI | Tableau | Microsoft Excel |
+|:---:|:---:|:---:|
+| <img src="https://img.icons8.com/color/96/power-bi.png" width="55"/> | <img src="https://cdn.simpleicons.org/tableau/E97627" width="55"/> | <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="55"/> |
+
+</div>
+
+---
+
+### 🤖 Machine Learning & Development Tools
+
+<div align="center">
+
+| Scikit-learn | Jupyter | Git | GitHub |
+|:---:|:---:|:---:|:---:|
+| <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="45"/> | <img src="https://skillicons.dev/icons?i=jupyter" width="45"/> | <img src="https://skillicons.dev/icons?i=git" width="45"/> | <img src="https://skillicons.dev/icons?i=github" width="45"/> |
+
+</div>
 
 ---
 
@@ -130,10 +140,14 @@ Practicing programming fundamentals, logical thinking, and problem-solving throu
 <img src="https://img.shields.io/badge/01-Data%20Collection-173B5E?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/02-Data%20Cleaning-245B7A?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/03-Exploratory%20Analysis-2878A8?style=for-the-badge"/>
+
 <br/><br/>
+
 <img src="https://img.shields.io/badge/04-SQL%20%26%20Statistics-245B7A?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/05-Data%20Visualization-173B5E?style=for-the-badge"/>
+
 <br/><br/>
+
 <img src="https://img.shields.io/badge/06-Insights%20%26%20Reporting-2878A8?style=for-the-badge"/>
 
 </div>
@@ -155,7 +169,7 @@ Practicing programming fundamentals, logical thinking, and problem-solving throu
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=soorajsunil38&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=soorajsunil38&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soorajsunil38&layout=compact&theme=tokyonight&hide_border=true"/>
 
