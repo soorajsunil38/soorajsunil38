@@ -43,60 +43,55 @@ I enjoy transforming raw datasets into meaningful insights through data cleaning
 
 ### 💻 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r&theme=dark" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,r&theme=dark&perline=8" height="65" />
+  <img src="https://img.icons8.com/color/96/sql.png" height="65" />
 </p>
 
 ### 🗄️ Databases & Data Management
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark&perline=8" height="65" />
 </p>
 
 ### 📊 Data Analysis & Scientific Computing
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="65" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="65" />
+  <img src="https://cdn.simpleicons.org/scipy/0C55A5" height="65" />
 </p>
 
 ### 📈 Data Visualization & Business Intelligence
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
+<p align="left">
+  <img src="https://img.icons8.com/color/96/power-bi.png" height="65" />
+  <img src="https://cdn.simpleicons.org/tableau/E97627" height="65" />
+  <img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" height="65" />
+  <img src="https://cdn.simpleicons.org/matplotlib/11557C" height="65" />
+  <img src="https://cdn.simpleicons.org/seaborn/4C72B0" height="65" />
 </p>
 
 ### 🤖 Machine Learning & Statistics
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Statistical_Analysis-6A5ACD?style=for-the-badge&logo=r&logoColor=white" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="65" />
+  <img src="https://skillicons.dev/icons?i=r&theme=dark" height="65" />
 </p>
 
 ### ⚙️ Development Tools & Platforms
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark&perline=8" height="65" />
 </p>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-<div align="center">
-
 ### 01 | CUSTOMER SHOPPING BEHAVIOR ANALYSIS
 
 **Python · PostgreSQL · Power BI**
-
-</div>
 
 - Developed an end-to-end customer behavior analytics pipeline.
 - Performed data cleaning, feature engineering and exploratory data analysis.
@@ -104,23 +99,15 @@ I enjoy transforming raw datasets into meaningful insights through data cleaning
 - Analyzed customer purchasing patterns and shopping trends.
 - Built interactive Power BI visualizations to communicate insights.
 
-<div align="center">
-
 <a href="https://github.com/soorajsunil38/Data-Analytics-Project">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
-
 ---
-
-<div align="center">
 
 ### 02 | SUPPLY CHAIN BOTTLENECK & LATE DELIVERY ANALYZER
 
 **Python · MySQL · Power BI · Scikit-learn**
-
-</div>
 
 - Analyzed 180,519 supply chain records to identify delivery delays and operational bottlenecks.
 - Performed data preprocessing, feature engineering and exploratory analysis.
@@ -128,33 +115,21 @@ I enjoy transforming raw datasets into meaningful insights through data cleaning
 - Developed a machine learning pipeline for late delivery risk prediction.
 - Building interactive Power BI dashboards for delivery, product and geographical performance analysis.
 
-<div align="center">
-
 <img src="https://img.shields.io/badge/STATUS-In_Progress-orange?style=for-the-badge" />
 
-</div>
-
 ---
-
-<div align="center">
 
 ### 03 | PYTHON FILE ORGANIZER
 
 **Python · Automation**
 
-</div>
-
 - Developed a Python utility to automate file organization.
 - Organizes files based on their extensions.
 - Automatically creates directories and moves files into appropriate categories.
 
-<div align="center">
-
 <a href="https://github.com/soorajsunil38/python_file_organizer">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-</div>
 
 ---
 
